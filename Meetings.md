@@ -76,3 +76,5 @@ The Data Panel agreed that: 
 3. questions remained about UPRN, its status and how it relates to the adopted solution for persistent resolvable identifiers. More work was needed before a proposal on the exchange of property and place information could be taken to the Board.
 
 ***
+
+### [[2015‐10‐22 Data Panel meeting]]
