@@ -94,3 +94,32 @@ The Data panel:
 ***
 
 ### [[2015‐04‐13 Data Panel meeting]]
+
+The panel evaluated proposals on language tags and country codes at this meeting. Paul Downey of GDS acted as challenge owner for these proposals and presented them to the panel.
+
+***
+
+### [[2015‐04‐27 Open Standards Board]]
+
+This was the fifth Open Standards Board, two proposals were tabled for discussion:
+
+1. Language tags
+1. Country codes
+
+A revised challenge on understanding government documents was also tabled. The Open Standards Board had previously asked for clarity on the scope and user need when they had been asked to review a proposal on this topic.
+
+#### Summary of outcomes
+
+The Board agreed:
+
+1. Understanding government documents is a good challenge to take through the process. The scope of the proposed challenge needs to be refined to clearly describe the user needs and two streams of work, one addressing the data elements and the other the vocabularies.
+2. The secretariat should investigate copyright of ISO standards and their general interrelationship with IETF specifications. It should also investigate putting a request to ISO for them to consider making language tags and country codes publicly available specifications.
+3. Subject to requested changes to the proposals, ISO 3166-1:2013 and ISO 639-1:2002 must be used in new systems handling data or web content that requires language tags or country codes.
+
+*** 
+
+### [[2014‐10‐06 Open Standards Board]]
+
+***
+
+### [[2014‐09‐22 Technical Panel meeting actions]]
