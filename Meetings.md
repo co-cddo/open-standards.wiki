@@ -37,7 +37,24 @@ The board agreed that:
 
 ***
 ### [[2015‐11‐13 Open Standards Board]]
+The board met to consider:
 
+1. recommendations on four proposals:
+  * exchange of property/place information
+  * exchange of location point information
+  * multi agency incident transfer
+  * publishing vacancies online
+2. the adoption of a fast track process for selecting open standards in some circumstances
+
+### Summary of outcomes
+
+The board agreed that the:
+
+1. Unique Property Reference Number (UPRN) should not be adopted as an open standard. Instead, the Board proposed the development of an open register of addressable locations to meet the user need.
+2. The European Terrestrial Reference System 1989 (ETRS89) must be used as mandated by the INSPIRE directive. For the rest of the world the World Geodetic System 1984 (WGS 84) must be adopted. The Board also agreed that other coordinate standards may be used, in addition to WGS 84/ETRS89, where they more readily suit the user need, e.g. greater accuracy required for precision engineering decisions.
+3. The Multi Agency Incident Transfer (MAIT) proposal should be adopted subject to clarification for the board of the suitability of the Creative Commons Attribution-NoDerivatives 4.0 International License to be applied to XML schema.
+4. The standard identified publishing vacancies online cannot be considered for adoption until the board has further clarification on several points relating to the proposal.
+5. The board shall discuss the fast track process for open standards by audio conference in the second week of December paper.
 ***
 ### [[2015‐10‐23 Data Panel meeting]]
 This meeting was scheduled to evaluate the following proposals:
