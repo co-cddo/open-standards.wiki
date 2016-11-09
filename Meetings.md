@@ -37,3 +37,16 @@ The board agreed that:
 ### [[2015‐11‐13 Open Standards Board]]
 
 ### [[2015‐10‐23 Data Panel meeting]]
+This meeting was scheduled to evaluate the following proposals:
+
+*   Multi agency incident transfer (MAIT): Multi Agency Incident Transfer Version 0.2.2
+*   Exchange of location point information: World Geodetic System 1984 (WGS 84)
+*   Exchange of property / place address information: Unique Property Reference Number (UPRN).
+
+#### Summary of outcomes
+
+The Data Panel agreed that: 
+
+1. MAIT could be recommended to the Open Standards Board once legal questions had been resolved.
+2. the proposed solution for exchange of location point information (WGS84) could be recommended to the Board once drafting issues identified by the Panel had been resolved.
+3. questions remained about UPRN, its status and how it relates to the adopted solution for persistent resolvable identifiers. More work was needed before a proposal on the exchange of property and place information could be taken to the Board.
