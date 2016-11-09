@@ -1,5 +1,13 @@
 Welcome to the tech-and-data-standards wiki!
 
+## The Process
+
+## Accepted Standards
+
+## On-Hold Standards
+
+
+
 ## Meetings
 
 
