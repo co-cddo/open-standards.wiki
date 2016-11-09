@@ -36,7 +36,9 @@ The board agreed that:
 4. The fast track process should be used for standards that are deemed eligible.
 
 ***
+
 ### [[2015‐11‐13 Open Standards Board]]
+
 The board met to consider:
 
 1. recommendations on four proposals:
@@ -55,7 +57,9 @@ The board agreed that the:
 3. The Multi Agency Incident Transfer (MAIT) proposal should be adopted subject to clarification for the board of the suitability of the Creative Commons Attribution-NoDerivatives 4.0 International License to be applied to XML schema.
 4. The standard identified publishing vacancies online cannot be considered for adoption until the board has further clarification on several points relating to the proposal.
 5. The board shall discuss the fast track process for open standards by audio conference in the second week of December paper.
+
 ***
+
 ### [[2015‐10‐23 Data Panel meeting]]
 This meeting was scheduled to evaluate the following proposals:
 
