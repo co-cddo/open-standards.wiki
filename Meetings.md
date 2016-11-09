@@ -78,3 +78,19 @@ The Data Panel agreed that: 
 ***
 
 ### [[2015‐10‐22 Data Panel meeting]]
+
+This meeting was held to evaluate the following proposals:
+
+*   Publishing vacancies online: JobPosting v2.1
+*   Multi agency incident transfer (MAIT): Multi Agency Incident Transfer Version 0.2.2
+
+#### Summary of outcomes
+
+The Data panel:
+
+1. agreed that JobPosting 2.1 should be put forward to the Open Standards Board as a recommended rather than compulsory open standard for publishing vacancies online, once revisions have been made to the proposal.
+2. deferred discussion of MAIT 0.2.2 to the next Panel meeting.
+
+***
+
+### [[2015‐04‐13 Data Panel meeting]]
