@@ -33,3 +33,5 @@ The board agreed that:
 2. The JobPosting schema must be used when jobs are advertised by government online.
 3. The redrafted understanding government information challenge is ready to go through the open standards process.
 4. The fast track process should be used for standards that are deemed eligible.
+
+### [[2015‐11‐13 Open Standards Board]]
