@@ -2,7 +2,9 @@ Welcome to the tech-and-data-standards wiki!
 
 ## The Process
 
-[[Challenge Owners]]
+In brief, ... [[Challenge Owners]] ...
+
+You can read [[How we select standards]] for the full details.
 
 ## Accepted Standards
 
