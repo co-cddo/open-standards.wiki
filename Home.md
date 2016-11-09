@@ -21,5 +21,8 @@ The board has specific [Terms of Reference](Open Standards Board Terms of Refere
 
 ### Minutes of previous meetings
 
+We maintain [minutes of all previous meetings](Meetings).
+
+The most recent meeting was:
+
 * [2016-09-20 Open Standards Panel meeting](2016‐09‐20-Open-Standards-Panel-meeting)
-* and
