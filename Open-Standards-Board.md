@@ -1,5 +1,3 @@
-# Open Standards Board
-
 ## Why do we need a Board?
 
 * Our criteria for open standards state that in order to be considered standards must be selected through an open process. We need to meet our own standards.
