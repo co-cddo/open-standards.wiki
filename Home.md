@@ -6,7 +6,11 @@ Welcome to the tech-and-data-standards wiki!
 
 ## On-Hold Standards
 
+## The Open Standards Board
 
+The [[Open Standards Board]] is made up of [[Board members]] who are [appointed](Appointment-as-Open-Standards-Board-Member). They are expert users and drawn from government and not-for-profit organisations as well as volunteers from academia and industry.
+
+The board has specific [Terms of Reference](Open Standards Board Terms of Reference) and all board members must abide by the [[Terms and Conditions for Appointment as Open Standards Board Member]]
 
 ## Meetings
 
