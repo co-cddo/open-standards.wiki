@@ -9,7 +9,7 @@ The Board members are:
 * Jeni Tennison, Open Data Institute
 * Adrian Hepworth, Atos
 * Chris Francis, SAP
-* Daniel Appelquist,  Government Digital Service
+* Daniel Appelquist,  Samsung Research Institute (UK)
 
 ## Biographies
  
