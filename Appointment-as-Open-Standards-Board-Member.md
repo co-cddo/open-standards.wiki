@@ -2,7 +2,7 @@
 
 ## PERIOD OF APPOINTMENT
 
-8 April 2014 – 7 October 2014
+2017-01-01 to 2018-01-01
 
 In order to maintain the Department’s high standards of public life any appointments made by the Minister for the Cabinet Office may be terminated in the event that an appointee is convicted of a criminal offence, and/or where the Minister believes that the appointee’s conduct means that he or she is no longer a suitable person as an Open Standards Board Member.
 
