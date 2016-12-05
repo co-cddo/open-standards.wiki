@@ -1,4 +1,4 @@
-New panel members have joined the Data Standards Panel (Gareth Rushgrove, Andrew Pickford and Matt Wilson). 
+New panel **members** have joined the Data Standards Panel (Gareth Rushgrove, Andrew Pickford and Matt Wilson). 
 
 The panel evaluated proposals on language tags and country codes at this meeting. Paul Downey of GDS acted as challenge owner for these proposals and presented them to the panel.
 
@@ -81,14 +81,12 @@ The panel would like to feed into a review of the process for selecting standard
 * Peter Mann, CDS Digital
 * Peter Winstanley, Scottish Government
 
-## Challenges discussed at this meeting:
+## Challenges talked about at this meeting:
 
-* [Language tags](https://standards.data.gov.uk/challenge/language-tags)</div>
-* [Country codes](https://standards.data.gov.uk/challenge/country-codes)</div>
+* [Language tags](https://standards.data.gov.uk/challenge/language-tags)
+* [Country codes](https://standards.data.gov.uk/challenge/country-codes)
 
-## Responses, Proposals and Standards Profiles discussed at this meeting</div>
+## Responses, Proposals and Standards Profiles discussed at this meeting
 
 *   [Language Tags Proposal](https://standards.data.gov.uk/proposal/language-tags-proposal)
 *   [Country codes proposal](https://standards.data.gov.uk/proposal/country-codes-proposal)
-
-</div>
