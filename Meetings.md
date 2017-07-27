@@ -1,6 +1,6 @@
 ## Minutes of previous meetings
 
-### [2016-11-24 Open Standards Board meeting](2016-11-24-open-standards-board-meeting)
+### [2016-11-24 Open Standards Board meeting](open-standards/docs/_meetings/2016-11-24-open-standards-board-meeting.md)
 
 The Board met to consider:
 
@@ -14,7 +14,7 @@ The Board met to consider:
 
 3. The future role of the Board and open standards in Government
 
-### Summary of outcomes:
+#### Summary of outcomes:
 
 The Board agreed that:
 
