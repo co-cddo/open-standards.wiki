@@ -1,5 +1,33 @@
 ## Minutes of previous meetings
 
+### [2016-11-24 Open Standards Board meeting](2016-11-24-open-standards-board-meeting)
+
+The Board met to consider:
+
+1. Proposals for two challenges;
+ 
+      a. Open Contracting Data Standard
+
+      b. Open standard for international development data
+
+2. The open standards process and Board membership
+
+3. The future role of the Board and open standards in Government
+
+### Summary of outcomes:
+
+The Board agreed that:
+
+1. The Open Contracting Data Standard (OCDS) must be used in the disclosure of data and documents at all stages of the government's contracting process.
+
+2. The International Aid Transparency Initiative (IATI) standard must be used for the publishing of government aid and development data.
+
+3. The process of electing new board members and reelection of existing external members should start after the meeting.
+
+4. The Board approved of the changes made to the process and the setting up of the GitHub wiki
+
+***
+
 ### [2016-09-20 Open Standards Panel meeting](2016‐09‐20-Open-Standards-Panel-meeting)
 
 This meeting was held to evaluate the following proposals:
