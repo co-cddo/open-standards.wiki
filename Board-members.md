@@ -4,7 +4,6 @@ The Board members are:
 * Adam Cooper, Bolton University
 * Matthew Dovey, Jisc
 * Paul Downey, Government Digital Service
-* Lee Edwards, London Borough of Redbridge
 * John Sheridan, The National Archives
 * Jeni Tennison, Open Data Institute
 * Adrian Hepworth, Atos
@@ -40,10 +39,6 @@ He has worked with a number of standards organisations including NISO, the Open 
 ### Paul Downey, Government Digital Service
 
 Paul Downey is a technical architect at the Government Digital Service (GDS), where he is helping to build GOV.UK. Formerly, he acted as BT's Chief Web Services Architect, served as an W3C Advisory Committee representative, and was a founding member of Osmosoft.com. He built SolderPad, and co-founded OSHUG, the Open Source Hardware monthly meet-up, and is mildly notorious for a set of uber-doodles collectively known as The Web is Agreement.
-
-### Lee Edwards, London Borough of Redbridge
-
-Lee Edwards has been the Chief ICT Officer for the London Borough of Redbridge since 2005. His principal focus has been to change the relationship between the council and the public, through the use of web technology. ICT is now leading the delivery of council initiatives, earning national recognition for innovation and engagement.
 
 ### Tim Kelsey, NHS England
 
