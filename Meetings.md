@@ -1,5 +1,20 @@
 ## Minutes of previous meetings
 
+### [2017-06-20 Open Standards Board meeting](https://github.com/alphagov/open-standards/blob/master/docs/_meetings/2017-6-20-open-standards-board-meeting.md)
+
+Context
+
+To review the purpose of the board and the Open Standards team following the discovery.
+
+#### Summary
+
+The recommendation that the Open Standards team act as challenge owners going forward was accepted.
+
+The board felt that Open Standards should be strongly enforced and that the current approach was not effective. Changes to the Tech Code of Practice (TCOP) were requested to make it clear the standards are mandatory.
+
+
+***
+
 ### [2016-11-24 Open Standards Board meeting](open-standards/docs/_meetings/2016-11-24-open-standards-board-meeting.md)
 
 The Board met to consider:
